@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 import Footer from "@/app/components/layout/footer"
@@ -87,6 +88,7 @@ export default function RootLayout({
           `}
         </Script>
       </body>
+      <GoogleAnalytics gaId="G-1Y6EHX5Y0G" />
 
     </html>
 
